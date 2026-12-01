@@ -100541,4 +100541,12 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 			{generation: 5, level: 47, moves: ["darkpulse", "flamethrower", "hyperbeam", "icebeam"]},
 		],
 	},
+	arachute: {
+		learnset: {
+			tailwind: ["9L1"],
+			stickyweb: ["9L11"],
+			bugbuzz: ["9L21"],
+			stunspore: ["9L31"],
+		},
+	},
 };
