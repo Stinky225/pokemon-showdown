@@ -5553,6 +5553,26 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		// We do not want Brambleghast to get Infiltrator in Randbats
 		num: 274,
 	},
+	windswept: {
+		onTryHit(target, source, move) {
+			if (target !== source && move.flags['wind']) {
+				if (!this.boost({ atk: 1 }, target, target)) {
+					this.add('-immune', target, '[from] ability: Wind Rider');
+				}
+				return null;
+			}
+		},
+		onSideConditionStart(side, source, sideCondition) {
+			const pokemon = this.effectState.target;
+			if (sideCondition.id === 'tailwind') {
+				this.boost({ atk: 1 }, pokemon, pokemon);
+			}
+		},
+		flags: { breakable: 1 },
+		name: "Windswept",
+		rating: 2,
+		num: 400,
+	},
 	wonderguard: {
 		onTryHit(target, source, move) {
 			if (target === source || move.category === 'Status' || move.id === 'struggle') return;
