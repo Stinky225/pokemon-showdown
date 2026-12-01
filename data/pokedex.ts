@@ -21070,4 +21070,15 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		eggGroups: ["Undiscovered"],
 		gen: 5,
 	},
+		arachute: {
+		num: -100,
+		name: "Arachute",
+		types: ["Bug", "Flying"],
+		baseStats: { hp: 65, atk: 55, def: 45, spa: 75, spd: 45, spe: 105 },
+		abilities: { 0: "Wind Rider", H: "Windswept" },
+		heightm: 0.5,
+		weightkg: 1.5,
+		color: "Green",
+		eggGroups: ["Bug"],
+	},
 };
