@@ -6252,4 +6252,8 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		isNonstandard: "Custom",
 		tier: "Illegal",
 	},
+	arachute: {
+		tier: "OU",
+		natDexTier: "OU",
+	}
 };
